@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #ffffff;
+  --fg: #0a0a0a;
+  --muted: #6b6b6b;
+  --line: #e4e4e4;
+  --panel: #f6f6f6;
+  --invert-bg: #0a0a0a;
+  --invert-fg: #ffffff;
+}
+
+.dark {
+  --bg: #0b0b0b;
+  --fg: #f2f2f2;
+  --muted: #8a8a8a;
+  --line: #262626;
+  --panel: #141414;
+  --invert-bg: #f2f2f2;
+  --invert-fg: #0b0b0b;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-panel: var(--panel);
+  --color-invert-bg: var(--invert-bg);
+  --color-invert-fg: var(--invert-fg);
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+html {
+  color-scheme: light;
+}
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+/* Shared Nulo primitives */
+.nulo-label {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.nulo-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 2.25rem;
+  padding: 0 0.9rem;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--fg);
+  font-size: 13px;
+  transition: border-color 120ms, background 120ms, color 120ms;
+}
+.nulo-btn:hover {
+  border-color: var(--fg);
+}
+.nulo-btn:focus-visible,
+.nulo-input:focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: 2px;
+}
+.nulo-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.nulo-btn-solid {
+  background: var(--invert-bg);
+  color: var(--invert-fg);
+  border-color: var(--invert-bg);
+}
+.nulo-btn-solid:hover {
+  opacity: 0.88;
+}
+
+.nulo-input {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--fg);
+  padding: 0.5rem 0.65rem;
+  font-size: 13px;
+}
+.nulo-input:hover {
+  border-color: var(--muted);
+}
+
+.nulo-panel {
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
