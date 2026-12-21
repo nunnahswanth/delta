@@ -53,15 +53,15 @@ body {
   color: var(--bg);
 }
 
-/* Shared Nulo primitives */
-.nulo-label {
+/* Shared UI primitives */
+.ui-label {
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted);
 }
 
-.nulo-btn {
+.ui-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -74,28 +74,28 @@ body {
   font-size: 13px;
   transition: border-color 120ms, background 120ms, color 120ms;
 }
-.nulo-btn:hover {
+.ui-btn:hover {
   border-color: var(--fg);
 }
-.nulo-btn:focus-visible,
-.nulo-input:focus-visible {
+.ui-btn:focus-visible,
+.ui-input:focus-visible {
   outline: 2px solid var(--fg);
   outline-offset: 2px;
 }
-.nulo-btn:disabled {
+.ui-btn:disabled {
   opacity: 0.4;
   cursor: not-allowed;
 }
-.nulo-btn-solid {
+.ui-btn-solid {
   background: var(--invert-bg);
   color: var(--invert-fg);
   border-color: var(--invert-bg);
 }
-.nulo-btn-solid:hover {
+.ui-btn-solid:hover {
   opacity: 0.88;
 }
 
-.nulo-input {
+.ui-input {
   width: 100%;
   border: 1px solid var(--line);
   background: var(--bg);
@@ -103,11 +103,11 @@ body {
   padding: 0.5rem 0.65rem;
   font-size: 13px;
 }
-.nulo-input:hover {
+.ui-input:hover {
   border-color: var(--muted);
 }
 
-.nulo-panel {
+.ui-panel {
   border: 1px solid var(--line);
   background: var(--bg);
 }

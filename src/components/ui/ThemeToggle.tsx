@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-export const themeScript = `(function(){try{var t=localStorage.getItem('nulo-theme');var d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d);}catch(e){}})();`;
+export const themeScript = `(function(){try{var t=localStorage.getItem('delta-theme');var d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d);}catch(e){}})();`;
 
 export function ThemeToggle() {
   const [dark, setDark] = useState<boolean | null>(null);
@@ -15,13 +15,13 @@ export function ThemeToggle() {
     const next = !document.documentElement.classList.contains("dark");
     document.documentElement.classList.toggle("dark", next);
     try {
-      localStorage.setItem("nulo-theme", next ? "dark" : "light");
+      localStorage.setItem("delta-theme", next ? "dark" : "light");
     } catch {}
     setDark(next);
   }
 
   return (
-    <button type="button" onClick={toggle} className="nulo-btn h-8 w-8 px-0" aria-label="Toggle dark mode" title="Toggle theme">
+    <button type="button" onClick={toggle} className="ui-btn h-8 w-8 px-0" aria-label="Toggle dark mode" title="Toggle theme">
       {dark ? (
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
           <circle cx="12" cy="12" r="4.5" />

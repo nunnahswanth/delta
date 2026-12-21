@@ -1,10 +1,10 @@
-# Nulo Diff
+# Delta
 
 Compare two texts or JSON documents side by side, with word-level highlights.
 
-Inspired by [Diffchecker](https://www.diffchecker.com). Written from scratch as part of the Nulo family of small tools.
+Inspired by [Diffchecker](https://www.diffchecker.com). Written from scratch.
 
-**Live demo:** [nulo-diff.vercel.app](https://nulo-diff.vercel.app)
+**Live demo:** [delta.vercel.app](https://delta.vercel.app)
 
 ## Screenshot
 

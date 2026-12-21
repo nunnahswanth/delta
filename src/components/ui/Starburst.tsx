@@ -1,4 +1,4 @@
-// The Nulo starburst: an off-centre hub with rays of uneven length.
+// Starburst mark: an off-centre hub with rays of uneven length.
 const HUB = { x: 13, y: 18 };
 const RAYS = [11, 7, 12, 8, 13, 6, 10, 8, 12, 7, 11, 9, 13, 6];
 

@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { themeScript } from "@/components/nulo/ThemeToggle";
+import { themeScript } from "@/components/ui/ThemeToggle";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nulo Diff",
+  title: "Delta",
   description: "Compare two texts or JSON documents side by side, with word-level highlights.",
 };
 

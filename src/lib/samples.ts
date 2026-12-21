@@ -1,11 +1,11 @@
-export const TEXT_A = `Nulo Diff compares two texts.
+export const TEXT_A = `Delta compares two texts.
 It runs fully in your browser.
 Paste the original on the left.
 Paste the new version on the right.
 Changes show up line by line.
 `;
 
-export const TEXT_B = `Nulo Diff compares two texts side by side.
+export const TEXT_B = `Delta compares two texts side by side.
 It runs fully in your browser.
 Paste the original on the left.
 Paste the changed version on the right.
@@ -14,7 +14,7 @@ Nothing leaves your machine.
 `;
 
 export const JSON_A = `{
-  "name": "nulo-diff",
+  "name": "delta",
   "version": "1.0.0",
   "private": true,
   "scripts": { "dev": "next dev", "build": "next build" },
@@ -24,7 +24,7 @@ export const JSON_A = `{
 
 export const JSON_B = `{
   "version": "1.1.0",
-  "name": "nulo-diff",
+  "name": "delta",
   "private": true,
   "scripts": { "build": "next build", "dev": "next dev", "start": "next start" },
   "dependencies": { "diff": "9.0.0", "next": "16.5.3", "react": "19.3.1" },

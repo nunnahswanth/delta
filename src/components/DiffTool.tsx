@@ -62,7 +62,7 @@ export function DiffTool() {
         <div className="ml-auto flex gap-2">
           <button
             type="button"
-            className="nulo-btn"
+            className="ui-btn"
             onClick={() => {
               setLeft(right);
               setRight(left);
@@ -72,7 +72,7 @@ export function DiffTool() {
           </button>
           <button
             type="button"
-            className="nulo-btn"
+            className="ui-btn"
             onClick={() => {
               setLeft("");
               setRight("");
@@ -91,7 +91,7 @@ export function DiffTool() {
 
       {/* Summary */}
       <div className="flex flex-wrap items-center gap-4 border-y border-line py-3 text-[13px]">
-        <span className="nulo-label">Result</span>
+        <span className="ui-label">Result</span>
         {identical ? (
           <span>No differences.</span>
         ) : (
@@ -106,7 +106,7 @@ export function DiffTool() {
       </div>
 
       {/* Output */}
-      <div className="nulo-panel overflow-x-auto font-mono text-[12.5px] leading-[1.7]">
+      <div className="ui-panel overflow-x-auto font-mono text-[12.5px] leading-[1.7]">
         {result.rows.length === 0 ? (
           <p className="p-6 font-sans text-[13px] text-muted">Paste text on both sides to compare.</p>
         ) : view === "split" ? (
@@ -226,14 +226,14 @@ function Editor({
   return (
     <label className="flex flex-col gap-2">
       <span className="flex items-center justify-between">
-        <span className="nulo-label">{label}</span>
+        <span className="ui-label">{label}</span>
         <span className="text-[11px] text-muted">{value.split("\n").length} lines</span>
       </span>
       <textarea
         value={value}
         onChange={(e) => onChange(e.target.value)}
         spellCheck={false}
-        className="nulo-input h-56 resize-y font-mono text-[12.5px] leading-relaxed"
+        className="ui-input h-56 resize-y font-mono text-[12.5px] leading-relaxed"
       />
       <span className="h-4 text-[12px] text-[#e5484d]">{error ? `Invalid JSON: ${error}` : ""}</span>
     </label>
