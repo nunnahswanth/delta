@@ -4,7 +4,7 @@ Compare two texts or JSON documents side by side, with word-level highlights.
 
 Inspired by [Diffchecker](https://www.diffchecker.com). Written from scratch.
 
-**Live demo:** [delta-nulowanth.vercel.app](https://delta-nulowanth.vercel.app)
+**Live demo:** [delta-nulo.vercel.app](https://delta-nulo.vercel.app)
 
 ## Screenshot
 
